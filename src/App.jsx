@@ -13,7 +13,7 @@ function App() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState("")
 
-  const API_URL = "http://localhost:5000/api/expenses"
+const API_URL = "https://expense-tracker-tqql.onrender.com/api/expenses"
 
   // Load expenses from MongoDB
   useEffect(() => {
